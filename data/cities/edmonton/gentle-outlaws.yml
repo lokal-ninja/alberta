@@ -7,5 +7,5 @@ city: Edmonton
 street: 104 Street NW
 housenumber: "7225"
 phone: +1-902-237-6494
-opening_hours: by appointment
+opening_hours: '"by appointment"'
 website: ""
