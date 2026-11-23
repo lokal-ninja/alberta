@@ -1,5 +1,5 @@
 ---
-title: "Petals 'n Blooms"
+title: "Petals 'N Blooms"
 url: /calgary/petals-n-blooms/
 shop: florist
 ---
