@@ -1,6 +1,6 @@
 ---
-title: Lamont
+title: lamont
 url: /lamont/
-latitude: 53.76
-longitude: -112.784
+latitude: 53.598
+longitude: -112.508
 ---

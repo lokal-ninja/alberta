@@ -1,6 +1,6 @@
 ---
 title: Sundre
 url: /sundre/
-latitude: 51.798
-longitude: -114.639
+latitude: 51.795
+longitude: -114.647
 ---
